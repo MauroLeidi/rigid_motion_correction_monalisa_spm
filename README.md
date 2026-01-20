@@ -57,3 +57,14 @@ motionParams = estimate_rigid_motion_params_spm( ...
 % Apply rigid motion to raw k-space
 [y_moco, t_moco] = apply_rigid_motion_to_kspace( ...
     y, t, timestampMs, motionParams, motionTimeMs );
+```
+## Installations needed
+You need to have Monalisa, (Pulseq if you are using it for trajectory generation) and SPM installed
+
+
+## Example Results
+Already with a 3 minutes acquisition, where the participant was ask to stand still, we can observe an improvement of the anatomical details:
+<img width="2360" height="969" alt="MOCO" src="https://github.com/user-attachments/assets/c2dc3888-a1a8-4c97-a353-d1a538aee59f" />
+
+
+
