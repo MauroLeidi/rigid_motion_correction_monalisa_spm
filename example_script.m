@@ -14,7 +14,9 @@
 %% !!! THIS SCRIPT DOES NOT RUN !!!
 % You need to make your own 4D recon and have your own working
 % reconstruction script, it's just an illustration of how / where to use
-% the two provided functions
+% the two provided functionser
+addpath(genpath('/Users/mauroleidi/Desktop/MattechGit/monalisa/'));
+addpath(genpath('/Users/mauroleidi/Desktop/MattechGit/pulseSeqYiwei/pulseq'));
 
 pathTo4DImage = '/Users/mauroleidi/Desktop/MattechGit/flexyphy_paper_folder/HPC/motion_Estimation/motion_correction/data/x_cs_tres5s.mat';
 PixelDims4DImage = [2 2 2 5];
